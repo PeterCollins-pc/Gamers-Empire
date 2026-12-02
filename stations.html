@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="[Your Name] - [Your Reg No]" />
+  <title>Gamers Empire | Stations &amp; Rates</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-flex">
+      <a href="index.html" class="brand-link">
+        <span class="brand-mark" aria-hidden="true">GE</span>
+        <span>
+          <strong>Gamers Empire</strong>
+          <small>Play • Compete • Rule the Arena</small>
+        </span>
+      </a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="stations.html" aria-current="page">Stations &amp; Rates</a></li>
+          <li><a href="tournaments.html">Peak &amp; Leagues</a></li>
+          <li><a href="contact.html">Book / Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1>Console &amp; PC Stations — Instant Session Estimator</h1>
+      <p class="lead">Choose your station, hours, and extra controllers to calculate your exact session bill.</p>
+
+      <div class="two-col">
+        <form id="ge-quote-form" class="panel" novalidate>
+          <div class="field">
+            <label for="ge-station">Select Station &amp; Hourly Rate</label>
+            <select id="ge-station">
+              <option value="6000">PS5 Pro Booth (UGX 6,000 / hr)</option>
+              <option value="4000">PS4 Pro Squad Station (UGX 4,000 / hr)</option>
+              <option value="5000">Xbox Series X Booth (UGX 5,000 / hr)</option>
+              <option value="7000">High-FPS Gaming PC (UGX 7,000 / hr)</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="ge-hours">Session Hours (0.5 to 6)</label>
+            <input type="number" id="ge-hours" step="0.5" min="0.5" max="6" value="1" />
+          </div>
+
+          <div class="field">
+            <label for="ge-pads">Extra Controllers (0 to 3, UGX 1,500/hr each)</label>
+            <input type="number" id="ge-pads" min="0" max="3" value="1" />
+          </div>
+
+          <button type="button" id="ge-calc-btn" class="btn btn-primary">Calculate Session Quote</button>
+          <p id="ge-quote-output" class="result-box" aria-live="polite">
+            Select your options above and click "Calculate Session Quote".
+          </p>
+        </form>
+
+        <aside class="panel">
+          <img
+            src="images/gamers empire floor.jpg"
+            alt="Players on PlayStation, Xbox, and PC stations inside Gamers Empire"
+            class="feature-img mb-1"
+          />
+          <h2>What Every Station Includes</h2>
+          <ul class="clean-list">
+            <li><strong>4K / High-Refresh Screens:</strong> Low-latency displays tuned for competitive play.</li>
+            <li><strong>Sanitized DualSense &amp; Xbox Pads:</strong> Tested before every customer handover.</li>
+            <li><strong>Popular Titles Ready:</strong> EA Sports FC, Tekken 8, Mortal Kombat, Call of Duty, and GTA.</li>
+          </ul>
+          <p class="mt-1"><a href="tournaments.html">Next: Check Peak Hours &amp; Leagues</a></p>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <p>Gamers Empire • <a href="tournaments.html">Peak &amp; Leagues</a></p>
+      <p>Developed by Ntegeka Peter Collins (2026-B071-14880)</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

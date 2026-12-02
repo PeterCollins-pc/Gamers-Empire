@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="[Your Name] - [Your Reg No]" />
+  <title>Gamers Empire | Peak &amp; Leagues</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-flex">
+      <a href="index.html" class="brand-link">
+        <span class="brand-mark" aria-hidden="true">GE</span>
+        <span>
+          <strong>Gamers Empire</strong>
+          <small>Play • Compete • Rule the Arena</small>
+        </span>
+      </a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="stations.html">Stations &amp; Rates</a></li>
+          <li><a href="tournaments.html" aria-current="page">Peak &amp; Leagues</a></li>
+          <li><a href="contact.html">Book / Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1>Peak-Hour Walk-In Advisor &amp; Weekend Leagues</h1>
+      <p class="lead">Check whether your squad can walk straight in or should reserve ahead during busy hours.</p>
+
+      <div class="two-col">
+        <div class="panel">
+          <div class="field">
+            <label for="ge-slot">Preferred Time Window</label>
+            <select id="ge-slot">
+              <option value="morning">Morning (10:00 AM – 1:30 PM — Quiet)</option>
+              <option value="afternoon">Afternoon (1:30 PM – 5:30 PM — Moderate)</option>
+              <option value="evening">Evening / Weekend (5:30 PM – 11:00 PM — Peak)</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="ge-players">Squad Size (1 to 12 Players)</label>
+            <input type="number" id="ge-players" min="1" max="12" value="4" />
+          </div>
+
+          <button type="button" id="ge-advisor-btn" class="btn btn-primary">Check Walk-In Advice</button>
+          <p id="ge-advisor-output" class="result-box" aria-live="polite">
+            Choose a time window and squad size, then click "Check Walk-In Advice".
+          </p>
+        </div>
+
+       <aside class="panel">
+          <img
+            src="images/gamers empire interior view.jpg"
+            alt="Busy gaming floor at Gamers Empire during session play"
+            class="feature-img mb-1"
+          />
+          <h2>Saturday Empire Showdowns</h2>
+          <p>Every Saturday from 3:00 PM, Gamers Empire hosts 1v1 and 2v2 knockout brackets with free-hour vouchers for winners.</p>
+          <p class="mt-1">Want to enter a bracket or hold booths? <a href="contact.html">Message the desk now</a>.</p>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <p>Gamers Empire • <a href="contact.html">Book / Contact</a></p>
+      <p>Developed by Ntegeka Peter Collins (2026-B071-14880)</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
