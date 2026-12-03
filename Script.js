@@ -76,11 +76,4 @@ if (geAdvisorBtn) {
     }
   });
 }
-const form = document.querySelector('form[name="booking"]');
-const message = document.getElementById("message");
-if(form && message){
-  form.addEventListener("submit" () =>{
-    ().preventDefault();
-  message.textContent = "Message sent successfully";});
-}
-  
+
