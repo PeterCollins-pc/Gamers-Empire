@@ -41,7 +41,6 @@ if (geCalcBtn) {
   });
 }
 
-// Feature 2 (tournaments.html): Peak-hour & squad walk-in advisor
 const geAdvisorBtn = document.getElementById("ge-advisor-btn");
 if (geAdvisorBtn) {
   geAdvisorBtn.addEventListener("click", function () {
@@ -77,3 +76,11 @@ if (geAdvisorBtn) {
     }
   });
 }
+const form = document.querySelector('form[name="booking"]');
+const message = document.getElementById("message");
+if(form && message){
+  form.addEventListener("submit" () =>{
+    ().preventDefault();
+  message.textContent = "Message sent successfully";});
+}
+  
