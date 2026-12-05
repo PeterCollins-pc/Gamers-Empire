@@ -15,7 +15,6 @@ body {
   margin: 0 auto;
 }
 
-/* Header & Navigation */
 .site-header {
   background-color: #070b14;
   border-bottom: 1px solid #334155;
@@ -90,13 +89,12 @@ body {
   color: #38bdf8;
 }
 
-/* Hero & Layout */
 .hero {
-  padding: 2.75rem 0 1.75rem;
+  padding: 20px 20px 10px;
 }
 
 .section {
-  padding: 2rem 0;
+  padding: 15px 0;
 }
 
 .hero-grid,
@@ -119,32 +117,32 @@ body {
 .eyebrow {
   color: #f59e0b;
   text-transform: uppercase;
-  font-size: 0.8rem;
+  font-size: 15px;
   font-weight: 700;
-  letter-spacing: 0.06em;
+  letter-spacing: 2px;
   margin: 0 0 0.4rem;
 }
 
 h1 {
   font-size: clamp(1.7rem, 4vw, 2.4rem);
   line-height: 1.2;
-  margin: 0 0 0.75rem;
+  margin: 0 0 2px;
 }
 
 .lead {
   color: #cbd5e1;
-  margin: 0 0 1.25rem;
+  margin: 0 0 8px;
 }
 
 .cta-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.75rem;
+  gap: 15px;
 }
 
 .btn {
   display: inline-block;
-  padding: 0.65rem 1.15rem;
+  padding: 15px 15px;
   border-radius: 8px;
   font-weight: 700;
   text-decoration: none;
@@ -163,14 +161,13 @@ h1 {
   background-color: transparent;
 }
 
-/* Cards, Forms & Panels */
 .signature-box,
 .panel,
 .card {
   background-color: #131c31;
   border: 1px solid #334155;
   border-radius: 12px;
-  padding: 1.35rem;
+  padding: 20px 20px 15px;
 }
 
 .signature-svg {
@@ -180,20 +177,20 @@ h1 {
 }
 
 .field {
-  margin-bottom: 1rem;
+  margin-bottom: 5px;
 }
 
 .field label {
   display: block;
   font-weight: 600;
-  margin-bottom: 0.35rem;
+  margin-bottom: 5px;
 }
 
 .field input,
 .field select,
 .field textarea {
-  width: 100%;
-  padding: 0.65rem 0.75rem;
+  width: 95%;
+  padding: 20px 20px;
   border-radius: 8px;
   border: 1px solid #334155;
   background-color: #0b1120;
@@ -202,8 +199,8 @@ h1 {
 }
 
 .result-box {
-  margin-top: 1rem;
-  padding: 0.85rem;
+  margin-top: 10px;
+  padding: 8px 12px;
   border-radius: 8px;
   background-color: #1e293b;
   border-left: 4px solid #f59e0b;
@@ -211,32 +208,31 @@ h1 {
 
 .clean-list {
   margin: 0;
-  padding-left: 1.2rem;
+  padding-left: 12px;
 }
 
 .mt-1 {
-  margin-top: 1rem;
+  margin-top: 10px;
 }
 
 .panel a {
   color: #38bdf8;
 }
 
-/* Footer */
 .site-footer {
-  margin-top: 2.5rem;
-  padding: 1.25rem 0;
+  margin-top: 30px;
+  padding: 15px 0;
   border-top: 1px solid #334155;
   background-color: #070b14;
   color: #cbd5e1;
-  font-size: 0.9rem;
+  font-size: 12px;
 }
 
 .footer-flex {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  gap: 0.75rem;
+  gap: 10px;
 }
 
 .site-footer a {
